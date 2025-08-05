@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background-color: rgb(203, 185, 163);
+    height:100vh;
+    border:1px solid black;
+    position:relative;
+}
+.sub-cont{
+    border: 1px solid black ;
+    position: absolute;
+    top:35%;
+    left:37%;
+    padding:20px;
+    border-radius: 8px;
+    display:flex;
+    align-items: center;
+    flex-direction: column;
+    gap:20px;
+}
+.write-sec{
+    display:flex;
+    gap:6px;
+}
+.write-sec input{
+    padding:12px;
+    font-size: 15px;
+    font-weight:500;
+    color:black;
+    background-color: chartreuse;
+}
+.write-sec button{
+    padding:2px 6px 2px 6px;
+}
+.yList{
+    list-style: none;
+}
+.list-sec{
+    display: flex;
+    flex-direction: column;
+}
+.listNonebtn{
+    display: none;
+}
